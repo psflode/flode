@@ -2,7 +2,7 @@
 
 # Flöde
 
-**A fast, touch- and controller-friendly app library and file manager for PlayStation 4**
+**A fast, touch- and controller-friendly file manager for PlayStation 4**
 
 Browse the packages on your own servers, install and organize your apps, manage USB disks, check your network and use it all
 from the console, a phone or a computer.
