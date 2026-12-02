@@ -1,7 +1,7 @@
 <div align="center">
 
 Your quest for the Perfect homebrew ends here.
-Welcome to FLÖDE.</n>
+Welcome to FLÖDE.<br>
 A perferct file manager for your PS4.
 
 <br>
