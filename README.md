@@ -5,7 +5,7 @@ Welcome to FLÖDE.
 
 <img src="image/flode-intro.gif" alt="Flöde" width="520" height="520">
 
-**English** · [German](README.de.md)
+**English** · [Deutsch](README.de.md)
 
 </div>
 
