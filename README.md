@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/sample_00_loading.jpg" alt="Flöde" width="520">
+<img src="images/flode-intro.gif" alt="Flöde" width="520">
 
 ### A fast, controller-friendly **file and library manager** for PlayStation 4
 
@@ -10,7 +10,7 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 ![Platform](https://img.shields.io/badge/PlayStation%204-1f6feb?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/7%20languages-3fb950?style=for-the-badge)
 
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Deutsch](README.de.md)
 
 [What it does](#what-it-does) · [Screens](#screens) · [Install](#install) · [Legal notice](#legal-notice)
 
