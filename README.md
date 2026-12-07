@@ -6,7 +6,7 @@
 
 Organize **your own** files, backups, saves and disks from the couch, a phone or a computer.
 
-![Latest release](https://img.shields.io/github/v/release/psflode/flode?style=for-the-badge&label=Download&color=41cdf0)(https://github.com/psflode/flode/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/psflode/flode?style=for-the-badge&label=Download&color=41cdf0)](https://github.com/psflode/flode/releases/latest)
 ![Platform](https://img.shields.io/badge/PlayStation%204-1f6feb?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/7%20languages-3fb950?style=for-the-badge)
 
