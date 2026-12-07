@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/sample_00_loading.jpg" alt="Flöde" width="520">
+<img src="images/sample_00_loading.jpg" alt="Flöde" width="520">
 
 ### A fast, controller-friendly **file and library manager** for PlayStation 4
 
@@ -14,7 +14,7 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 
 [What it does](#what-it-does) · [Screens](#screens) · [Install](#install) · [Legal notice](#legal-notice)
 
-<img src=".github/sample_02_library.jpg" alt="Flöde: the Library tab" width="100%">
+<img src="images/sample_02_library.jpg" alt="Flöde: the Library tab" width="100%">
 
 </div>
 
@@ -37,20 +37,20 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 
 <table>
   <tr>
-    <td width="50%"><img src=".github/sample_03_game_files.jpg" alt="Files of an installed item"><br><sub><b>Library</b>: what is installed and which files it has.</sub></td>
-    <td width="50%"><img src=".github/sample_04_saves.jpg" alt="Saves tab"><br><sub><b>Saves</b>: the saves on the console and where their backups are.</sub></td>
+    <td width="50%"><img src="images/sample_03_game_files.jpg" alt="Files of an installed item"><br><sub><b>Library</b>: what is installed and which files it has.</sub></td>
+    <td width="50%"><img src="images/sample_04_saves.jpg" alt="Saves tab"><br><sub><b>Saves</b>: the saves on the console and where their backups are.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src=".github/sample_05_explorer.jpg" alt="Explorer tab"><br><sub><b>Explorer</b>: a two-pane file manager.</sub></td>
-    <td width="50%"><img src=".github/sample_06_storage.jpg" alt="Storage tab"><br><sub><b>Storage</b>: space of the internal disk and USB disks.</sub></td>
+    <td width="50%"><img src="images/sample_05_explorer.jpg" alt="Explorer tab"><br><sub><b>Explorer</b>: a two-pane file manager.</sub></td>
+    <td width="50%"><img src="images/sample_06_storage.jpg" alt="Storage tab"><br><sub><b>Storage</b>: space of the internal disk and USB disks.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src=".github/sample_07_network.jpg" alt="Network tab with the live topology"><br><sub><b>Network</b>: a live map of your connection.</sub></td>
-    <td width="50%"><img src=".github/sample_08_statistics.jpg" alt="Statistics tab"><br><sub><b>Statistics</b>: the console and the program, live.</sub></td>
+    <td width="50%"><img src="images/sample_07_network.jpg" alt="Network tab with the live topology"><br><sub><b>Network</b>: a live map of your connection.</sub></td>
+    <td width="50%"><img src="images/sample_08_statistics.jpg" alt="Statistics tab"><br><sub><b>Statistics</b>: the console and the program, live.</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src=".github/sample_09_settings.jpg" alt="Settings tab"><br><sub><b>Settings</b>: language, theme, clock and more.</sub></td>
-    <td width="50%"><img src=".github/sample_10_help.jpg" alt="Help tab"><br><sub><b>Help</b>: questions and answers inside the program.</sub></td>
+    <td width="50%"><img src="images/sample_09_settings.jpg" alt="Settings tab"><br><sub><b>Settings</b>: language, theme, clock and more.</sub></td>
+    <td width="50%"><img src="images/sample_10_help.jpg" alt="Help tab"><br><sub><b>Help</b>: questions and answers inside the program.</sub></td>
   </tr>
 </table>
 
