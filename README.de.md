@@ -20,8 +20,8 @@ Organisiere **deine eigenen** Dateien, Backups, Spielstände und Laufwerke vom S
 
 > [!IMPORTANT]
 > **Flöde enthält KEINE Spiele, KEINE Apps und KEINE Links dazu.** Es wird leer ausgeliefert. Es ist nur ein Manager
-> für Dateien, die **du** bereits besitzt: Es sieht sich deine eigenen Ordner, deine eigenen Server und deine eigenen
-> Laufwerke an und hilft dir, Ordnung zu halten. Nichts davon wird vom Autor gehostet, verbreitet oder indiziert.
+> für Dateien, die **du** bereits besitzt: Es greift auf Ihre eigene PS4 zu und hilft Ihnen dabei, Ordnung zu halten.
+> Nichts darin wird vom Autor gehostet, verbreitet oder indexiert.
 
 ## Funktionen
 
