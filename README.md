@@ -26,7 +26,6 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 ## What it does
 
 - **Library:** everything installed on the console, grouped with its updates and add-ons, with sizes and storage.
-- **Your own servers:** list the files of a folder, NAS or computer you run (HTTP, Samba or FTP) and copy them over.
 - **Backups and saves:** copy to USB disks or a network folder, restore, clone, and see at a glance which backups are outdated.
 - **Storage and files:** space of every disk, a two-pane file manager, USB disks and formatting.
 - **Network tools:** a live map of your connection, a speed test and a plain-words network test.
