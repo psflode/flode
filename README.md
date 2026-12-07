@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/flode-intro.gif" alt="Flöde" width="520">
+<img src="images/flode-intro.gif" alt="Flöde" width="260">
 
 ### A fast, controller-friendly **file and library manager** for PlayStation 4
 
