@@ -20,8 +20,8 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 
 > [!IMPORTANT]
 > **Flöde comes with NO games, NO apps and NO links to any of them.** It ships empty. It is only a manager for files
-> that **you** already own: it looks at your own PS4 and helps you keep them tidy. Nothing in it is hosted, distributed or
-> indexed by the author.
+> that **you** already own: it looks at your own PS4 and helps you keep them tidy. 
+> Nothing in it is hosted, distributed or indexed by the author.
 
 ## What it does
 
@@ -64,11 +64,6 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 You need a PlayStation 4 that its owner has set up to run additional apps, and, optionally, an exFAT USB disk for backups.
 This repository gives no instructions and no tools for setting up a console.
 
-## Using it
-
-Add the address of **your own** server in *Settings > Repositories* (for example `smb://192.168.1.10/folder`), and follow
-the help inside the program. The footer of every screen shows the buttons that work there.
-
 ## Legal notice
 
 > [!WARNING]
@@ -87,8 +82,7 @@ the help inside the program. The footer of every screen shows the buttons that w
 ## Privacy
 
 Settings and credentials stay **on the console**; there is no account on any server of the project. Anonymous usage data
-is on by default and can be turned off in *Settings > Version*; with it off, nothing is sent. The program asks before it
-downloads or installs anything.
+is on by default and can be turned off in *Settings > Version*; with it off, nothing is sent. 
 
 ## Third-party components
 
@@ -97,4 +91,4 @@ LLVM/clang. Each keeps its own license.
 
 ## License
 
-See the `LICENSE` file. Third-party components keep their own licenses.
+Third-party components keep their own licenses.

@@ -20,7 +20,7 @@ Organisiere **deine eigenen** Dateien, Backups, Spielstände und Laufwerke vom S
 
 > [!IMPORTANT]
 > **Flöde enthält KEINE Spiele, KEINE Apps und KEINE Links dazu.** Es wird leer ausgeliefert. Es ist nur ein Manager
-> für Dateien, die **du** bereits besitzt: Es greift auf Ihre eigene PS4 zu und hilft Ihnen dabei, Ordnung zu halten.
+> für Dateien, die **du** bereits besitzt: Es greift auf Ihre eigene PS4 zu und hilft Ihnen dabei, Ordnung zu halten. 
 > Nichts darin wird vom Autor gehostet, verbreitet oder indexiert.
 
 ## Funktionen
@@ -64,11 +64,6 @@ Organisiere **deine eigenen** Dateien, Backups, Spielstände und Laufwerke vom S
 Du brauchst eine PlayStation 4, die ihr Besitzer für zusätzliche Apps vorbereitet hat, und optional ein exFAT-USB-Laufwerk
 für Backups. Dieses Repository enthält weder Anleitungen noch Werkzeuge, um eine Konsole vorzubereiten.
 
-## Benutzung
-
-Trage die Adresse **deines eigenen** Servers unter *Einstellungen > Repositories* ein (zum Beispiel `smb://192.168.1.10/ordner`)
-und folge der Hilfe im Programm. Die Fußzeile jedes Bildschirms zeigt die Tasten, die dort funktionieren.
-
 ## Rechtlicher Hinweis
 
 > [!WARNING]
@@ -90,7 +85,7 @@ und folge der Hilfe im Programm. Die Fußzeile jedes Bildschirms zeigt die Taste
 
 Einstellungen und Zugangsdaten bleiben **auf der Konsole**; es gibt kein Konto bei einem Server des Projekts. Anonyme
 Nutzungsdaten sind standardmäßig an und lassen sich unter *Einstellungen > Version* ausschalten; ausgeschaltet wird
-nichts gesendet. Das Programm fragt, bevor es etwas herunterlädt oder installiert.
+nichts gesendet. 
 
 ## Komponenten von Drittanbietern
 
@@ -99,4 +94,4 @@ LLVM/clang. Jede behält ihre eigene Lizenz.
 
 ## Lizenz
 
-Siehe die Datei `LICENSE`. Komponenten von Drittanbietern behalten ihre eigenen Lizenzen.
+Komponenten von Drittanbietern behalten ihre eigenen Lizenzen.
