@@ -30,7 +30,7 @@ Organisiere **deine eigenen** Dateien, Backups, Spielstände und Laufwerke vom S
 - **Speicher und Dateien:** Platz jedes Laufwerks, ein Dateimanager mit zwei Fenstern, USB-Laufwerke und Formatieren.
 - **Netzwerk-Werkzeuge:** eine Live-Karte deiner Verbindung, ein Geschwindigkeitstest und ein Netzwerktest in einfachen Worten.
 - **Steuerung von überall:** eine Webseite und Handy-Seiten, die per QR-Code geöffnet werden.
-- **Fürs Sofa gemacht:** Controller, Touchpad, Designs, Töne und **7 Sprachen** (English, Português, Français, Español, Deutsch, Русский, 日本語).
+- **Fürs Sofa gemacht:** Controller, Touchpad, Designs, Töne und **7 Sprachen** (English,  Deutsch,  Français, Español, Português, Русский, 日本語).
 
 ## Bildschirme
 

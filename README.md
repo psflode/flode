@@ -30,7 +30,7 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 - **Storage and files:** space of every disk, a two-pane file manager, USB disks and formatting.
 - **Network tools:** a live map of your connection, a speed test and a plain-words network test.
 - **Control from anywhere:** a web page and phone pages opened by QR code.
-- **Made for the couch:** controller, touch pad, themes, sounds and **7 languages** (English, Português, Français, Español, Deutsch, Русский, 日本語).
+- **Made for the couch:** controller, touch pad, themes, sounds and **7 languages** (English,  Deutsch,  Français, Español, Português, Русский, 日本語).
 
 ## Screens
 
