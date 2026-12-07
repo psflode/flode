@@ -26,7 +26,6 @@ Organisiere **deine eigenen** Dateien, Backups, Spielstände und Laufwerke vom S
 ## Funktionen
 
 - **Bibliothek:** alles, was auf der Konsole installiert ist, gruppiert mit Updates und Erweiterungen, mit Größen und Speicherort.
-- **Deine eigenen Server:** Dateien eines Ordners, NAS oder Computers auflisten, den du selbst betreibst (HTTP, Samba oder FTP), und auf die Konsole kopieren.
 - **Backups und Spielstände:** auf USB-Laufwerke oder einen Netzwerkordner kopieren, wiederherstellen, klonen und auf einen Blick sehen, welche Backups veraltet sind.
 - **Speicher und Dateien:** Platz jedes Laufwerks, ein Dateimanager mit zwei Fenstern, USB-Laufwerke und Formatieren.
 - **Netzwerk-Werkzeuge:** eine Live-Karte deiner Verbindung, ein Geschwindigkeitstest und ein Netzwerktest in einfachen Worten.
