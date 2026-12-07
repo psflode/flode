@@ -20,8 +20,8 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 
 > [!IMPORTANT]
 > **Flöde comes with NO games, NO apps and NO links to any of them.** It ships empty. It is only a manager for files
-> that **you** already own: it looks at your own folders, your own servers and your own disks, and helps you keep them
-> tidy. Nothing in it is hosted, distributed or indexed by the author.
+> that **you** already own: it looks at your own PS4 and helps you keep them tidy. Nothing in it is hosted, distributed or
+> indexed by the author.
 
 ## What it does
 
