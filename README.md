@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/flode-intro.gif" alt="Flöde" width="260">
+<img src="images/flode-intro.gif" alt="Flöde" width="520">
 
 ### A fast, controller-friendly **file and library manager** for PlayStation 4
 
@@ -26,6 +26,9 @@ Organize **your own** files, backups, saves and disks from the couch, a phone or
 ## What it does
 
 - **Library:** everything installed on the console, grouped with its updates and add-ons, with sizes and storage.
+- **Trophies:** every trophy list, with its own backups; back up, restore, copy between accounts or remove them, right from the couch.
+- **Accounts:** create or remove local users on the console, and choose where avatar pictures come from.
+- **Home Screen:** see it as icons per account, pin, hide or reorder tiles, sort them into folders, and refresh it without a full restart.
 - **Backups and saves:** copy to USB disks or a network folder, restore, clone, and see at a glance which backups are outdated.
 - **Storage and files:** space of every disk, a two-pane file manager, USB disks and formatting.
 - **Network tools:** a live map of your connection, a speed test and a plain-words network test.
@@ -69,8 +72,8 @@ This repository gives no instructions and no tools for setting up a console.
 > [!WARNING]
 > **Read this before using Flöde.**
 
-- Flöde is a **file-management tool**. It **contains, hosts, distributes or links to no games, apps or any copyrighted
-  content**, and the author does not provide, suggest or endorse any source for them.
+- Flöde is a **file-management tool**. It **does not contain, host, distribute, or provide links to games, applications,
+  or any copyrighted content**, and the author does not provide, suggest or endorse any source for them.
 - **You are fully responsible for what you do with it**: for the files you add, the places you connect it to and how
   you use it. Use it only with content you own or have the right to use, and follow the laws of your country.
 - The author **takes no responsibility**, legal or otherwise, for any use of the software, for any content handled with it

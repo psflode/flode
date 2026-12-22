@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/flode-intro.gif" alt="Flöde" width="260">
+<img src="images/flode-intro.gif" alt="Flöde" width="520">
 
 ### Ein schneller **Datei- und Bibliotheksmanager** für die PlayStation 4, gemacht für den Controller
 
@@ -26,6 +26,9 @@ Organisiere **deine eigenen** Dateien, Backups, Spielstände und Laufwerke vom S
 ## Funktionen
 
 - **Bibliothek:** alles, was auf der Konsole installiert ist, gruppiert mit Updates und Erweiterungen, mit Größen und Speicherort.
+- **Trophäen:** jede Trophäenliste mit ihren eigenen Backups; vom Sofa aus sichern, wiederherstellen, zwischen Konten kopieren oder entfernen.
+- **Konten:** lokale Nutzer der Konsole anlegen oder entfernen, und auswählen, woher die Avatarbilder kommen.
+- **Startbildschirm:** als Symbole je Konto ansehen, Kacheln anheften, ausblenden oder neu anordnen, in Ordner sortieren und ohne vollständigen Neustart aktualisieren.
 - **Backups und Spielstände:** auf USB-Laufwerke oder einen Netzwerkordner kopieren, wiederherstellen, klonen und auf einen Blick sehen, welche Backups veraltet sind.
 - **Speicher und Dateien:** Platz jedes Laufwerks, ein Dateimanager mit zwei Fenstern, USB-Laufwerke und Formatieren.
 - **Netzwerk-Werkzeuge:** eine Live-Karte deiner Verbindung, ein Geschwindigkeitstest und ein Netzwerktest in einfachen Worten.
@@ -69,9 +72,9 @@ für Backups. Dieses Repository enthält weder Anleitungen noch Werkzeuge, um ei
 > [!WARNING]
 > **Bitte vor der Benutzung von Flöde lesen.**
 
-- Flöde ist ein **Werkzeug zur Dateiverwaltung**. Es **enthält, hostet, verbreitet und verlinkt keine Spiele, Apps oder
-  urheberrechtlich geschützten Inhalte**, und der Autor stellt keine Quellen dafür bereit, schlägt keine vor und
-  befürwortet keine.
+- Flöde ist ein **Werkzeug zur Dateiverwaltung**. Es **enthält, hostet oder verbreitet keine Spiele, Apps oder
+  urheberrechtlich geschützten Inhalte und verlinkt nicht darauf**, und der Autor stellt keine Quellen dafür bereit,
+  schlägt keine vor und befürwortet keine.
 - **Du bist allein verantwortlich für das, was du damit tust**: für die Dateien, die du hinzufügst, die Orte, mit denen
   du es verbindest, und die Art, wie du es benutzt. Verwende es nur mit Inhalten, die du besitzt oder nutzen darfst, und
   halte dich an die Gesetze deines Landes.
